@@ -20,3 +20,9 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 ## Books
 
 - [Unity 2018 by Example](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
+
+## Communities
+
+- [UnityForOculusGo subreddint](https://www.reddit.com/r/UnityforOculusGo/)
+- [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
+- [Unity forum](https://forum.unity.com/)
