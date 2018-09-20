@@ -10,7 +10,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 ## Reference guides and documentation
 
-[Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
+- [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
 ## Example projects
 
