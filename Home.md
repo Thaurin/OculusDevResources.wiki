@@ -23,7 +23,15 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 ## Books
 
+The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books online, including many books on Unity development. You can sign up for a free trial.
+
 - [Unity 2018 by Example](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
+
+  The last two chapters of this book are about VR game development.
+
+- [Unity in Action: Multiplatform game development in C# with Unity 5](https://www.safaribooksonline.com/library/view/unity-in-action/9781617292323/)
+
+Although this is about Unity 5, I've seen it recommended on the internet.
 
 ## Communities
 
