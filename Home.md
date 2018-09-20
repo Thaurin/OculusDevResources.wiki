@@ -2,15 +2,15 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 # Unity3D Resources
 
-## Getting started
+## 1. Getting started
 
 - [How to build an app for the Oculus Go](https://medium.com/inborn-experience/how-to-build-an-app-for-the-oculus-go-from-start-to-finish-with-unity-cb72d931ddae) - This tutorial goes into the steps required to set up your development environment, from downloading and configuring Unity, the Android SDK, to importing Oculus Utilities for Unity, to compiling your first scene in VR.
 
-## Reference guides and documentation
+## 2. Reference guides and documentation
 
 - [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
-## Unity projects
+## 3. Unity projects
 
 ### Code and examples examples
 
@@ -28,11 +28,11 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [Sounds of the Woods](https://github.com/kyleqian/SOUNDS-OF-THE-WOODS) - A game made in Unity by Angela He and Kyle Qian. [Oculus Go store page](https://www.oculus.com/experiences/go/1283301105105802/)
 - [The Ancient Island](https://github.com/kalcho97/The-Ancient-Island) - "The Ancient Island takes you to a beautiful island where you can exercise your short-term memory in very relaxing and casual way." [Oculus Go store page](https://www.oculus.com/experiences/go/1498825086844729/)
 
-## Videos and tutorials
+## 4. Videos and tutorials
 
 - [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although VR is not specifically covered, this seems like a high-quality and recent set of videos on Unity game development.
 
-## Books
+## 5. Books
 
 The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books online, including many books on Unity development. You can sign up for a free trial.
 
@@ -41,7 +41,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [Virtual Reality Projects](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) (2015) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
 - [Learning Virtual Reality](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) (2015) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
 
-## Communities
+## 6. Communities
 
 - [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
