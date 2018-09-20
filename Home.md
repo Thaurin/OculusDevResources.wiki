@@ -19,6 +19,10 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [A Unity project showing a simple way to interact with multiple objects in mobile](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
 - [A simple Virtual Reality application utilizing first-person movement](https://github.com/johannesridho/simple-vr-app)
 
+## Videos and tutorials
+
+- [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although no VR is covered, this seems like a high-quality and recent set of videos on Unity game development.
+
 ## Books
 
 The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books online, including many books on Unity development. You can sign up for a free trial.
