@@ -29,6 +29,6 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 ## Communities
 
-- [UnityForOculusGo subreddint](https://www.reddit.com/r/UnityforOculusGo/)
+- [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
 - [Unity VR forum](https://forum.unity.com/forums/vr.160/)
