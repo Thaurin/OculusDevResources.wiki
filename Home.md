@@ -12,10 +12,14 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 - [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
+## Input and interaction
+
+- [Tracking and rendering the controller](https://forum.unity.com/threads/oculus-go-controller.555949/)
+
 ## Example projects
 
 - [A Unity project showing a simple way to interact with multiple objects in mobile](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
-- [A simple Virtual Reality application using Unity](https://github.com/johannesridho/simple-vr-app)
+- [A simple Virtual Reality application utilizing first-person movement](https://github.com/johannesridho/simple-vr-app)
 
 ## Books
 
