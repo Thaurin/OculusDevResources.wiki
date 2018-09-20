@@ -21,7 +21,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 ## Videos and tutorials
 
-- [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although no VR is covered, this seems like a high-quality and recent set of videos on Unity game development.
+- [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although VR is not specifically covered, this seems like a high-quality and recent set of videos on Unity game development.
 
 ## Books
 
