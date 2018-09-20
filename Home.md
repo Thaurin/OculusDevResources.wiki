@@ -14,10 +14,11 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 - [Tracking and rendering the controller](https://forum.unity.com/threads/oculus-go-controller.555949/)
 
-## Example projects
+## Example projects and games in Unity
 
 - [A Unity project showing a simple way to interact with multiple objects in mobile](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
 - [A simple Virtual Reality application utilizing first-person movement](https://github.com/johannesridho/simple-vr-app)
+- [Sounds of the Woods](https://github.com/kyleqian/SOUNDS-OF-THE-WOODS) - A game made in Unity by Angela He and Kyle Qian. [Oculus Go store page](https://www.oculus.com/experiences/go/1283301105105802/)
 
 ## Videos and tutorials
 
