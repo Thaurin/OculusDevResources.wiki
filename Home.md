@@ -25,8 +25,8 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 - [Unity 2018 by Example](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/) - The last two chapters of this book, [chapter 9](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/ch09.html) and [chapter 10](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/ch10.html), are about VR game development.
 - [Unity in Action: Multiplatform game development in C# with Unity 5](https://www.safaribooksonline.com/library/view/unity-in-action/9781617292323/) - Although it is about Unity 5 (March 2017), I've seen this book recommended on the internet.
-- [Virtual Reality Projects (2015)](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
-- [Learning Virtual Reality (2015)](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
+- [Virtual Reality Projects](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) (2015) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
+- [Learning Virtual Reality](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) (2015) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
 
 ## Communities
 
