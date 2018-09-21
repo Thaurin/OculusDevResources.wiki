@@ -19,7 +19,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 ### Example projects
 
-- [A Unity scene showing a simple way to interact with multiple objects in mobile](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
+- [A Unity project showing a simple way to interact with multiple objects in mobile](https://github.com/BirdmaskStudio/GearGo-Interactions)
 - [A simple Virtual Reality application utilizing first-person movement](https://github.com/johannesridho/simple-vr-app)
 - [The Glade](https://github.com/patrickjkelly5/theglade) - A scene with an animated spider crawling forward.
 - [StreetViewVR](https://github.com/HiromuKato/StreetViewVR) - A sample scene that displays a Google StreetView photo in 360 degrees.
