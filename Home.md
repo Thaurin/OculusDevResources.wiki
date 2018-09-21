@@ -33,6 +33,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 ## 4. Videos and tutorials
 
 - [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although VR is not specifically covered, this seems like a high-quality and recent set of videos on Unity game development.
+- [Learn Unity 3D for Absolute Beginners](https://www.udemy.com/learnunity3d/) - Free Udemy course for Unity, with an introduction to AR.
 
 ## 5. Books
 
