@@ -10,18 +10,19 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 - [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
-## 3. Unity projects
+## 3. Projects and code
 
-### Code and examples examples
+### Code snippets and examples
 
 - [Tracking and rendering the controller](https://forum.unity.com/threads/oculus-go-controller.555949/)
 - [Reusable scripts, objects and packages](https://github.com/SalvatoreTosti/unity-scripts)
 
-### Example scenes
+### Example projects
 
 - [A Unity scene showing a simple way to interact with multiple objects in mobile](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/)
 - [A simple Virtual Reality application utilizing first-person movement](https://github.com/johannesridho/simple-vr-app)
 - [The Glade](https://github.com/patrickjkelly5/theglade) - A scene with an animated spider crawling forward.
+- [StreetViewVR](https://github.com/HiromuKato/StreetViewVR) - A sample scene that displays a Google StreetView photo in 360 degrees.
 
 ### Game projects
 
