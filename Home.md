@@ -27,6 +27,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 - [Sounds of the Woods](https://github.com/kyleqian/SOUNDS-OF-THE-WOODS) - A game made in Unity by Angela He and Kyle Qian. [Oculus Go store page](https://www.oculus.com/experiences/go/1283301105105802/)
 - [The Ancient Island](https://github.com/kalcho97/The-Ancient-Island) - "The Ancient Island takes you to a beautiful island where you can exercise your short-term memory in very relaxing and casual way." [Oculus Go store page](https://www.oculus.com/experiences/go/1498825086844729/)
+- [GearVRSpaceShooter][(https://github.com/nmehlei/GearVRSpaceShooter) - A 3D space shooter game for GearVR. Uses a few obsolete/deprecated API's, but this is easily fixed.
 
 ## 4. Videos and tutorials
 
