@@ -37,7 +37,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 ## 5. Books
 
-The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books online, including many books on Unity development. You can sign up for a free trial.
+The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books and videos online, including many on Unity development. You can sign up for a free trial.
 
 - [Unity 2018 by Example](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/) - The last two chapters of this book, [chapter 9](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/ch09.html) and [chapter 10](https://www.safaribooksonline.com/library/view/unity-2018-by/9781788398701/ch10.html), are about VR game development.
 - [Unity in Action: Multiplatform game development in C# with Unity 5](https://www.safaribooksonline.com/library/view/unity-in-action/9781617292323/) - Although it is about Unity 5 (March 2017), I've seen this book recommended on the internet.
@@ -49,3 +49,13 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
 - [Unity VR forum](https://forum.unity.com/forums/vr.160/)
+
+# Blender resources
+
+Although Blender is not specific to VR or the Oculus Go, it is a free and useful tool in the creation of assets for our game. Here are collected resources useful in learning to use Blender.
+
+## 1. Videos and tutorials
+
+The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books and videos online, including many on Unity development. You can sign up for a free trial.
+
+[Introduction to Blender LiveLessons](https://www.safaribooksonline.com/videos/introduction-to-blender/9780134191010)
