@@ -53,7 +53,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 # Blender resources
 
-Although Blender is not specific to VR or the Oculus Go, it is a free and useful tool in the creation of assets for our game. Here are collected resources useful in learning to use Blender.
+Blender is a free and very useful tool in the creation of assets for our VR game or experience. Here are some collected resources that are useful in learning to use Blender.
 
 ## 1. Videos and tutorials
 
