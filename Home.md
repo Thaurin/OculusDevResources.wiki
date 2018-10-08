@@ -61,3 +61,9 @@ Blender is a free and very useful tool in the creation of assets for our VR game
 The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books and videos online, including many on Unity development. You can sign up for a free trial.
 
 [Introduction to Blender LiveLessons](https://www.safaribooksonline.com/videos/introduction-to-blender/9780134191010)
+
+# Game resources
+
+This is a collection of game resources which can kickstart your project with ready-to-use, free assets.
+
+- [Open Game Art](https://opengameart.org/) - Textures, sound, music, etc. for your games.
