@@ -50,6 +50,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 - [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
+- [Gamedev subreddit](https://www.reddit.com/r/gamedev/) - A general gamedev subreddit that offers tons of useful information, a good [Getting Started guide](https://www.reddit.com/r/gamedev/wiki/faq#wiki_getting_started), [FAQ](https://www.reddit.com/r/gamedev/wiki/faq) and [Wiki](https://www.reddit.com/r/gamedev/wiki/index).
 - [Unity VR forum](https://forum.unity.com/forums/vr.160/)
 
 # Blender resources
