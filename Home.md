@@ -46,7 +46,13 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [Virtual Reality Projects](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) (2015) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
 - [Learning Virtual Reality](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) (2015) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
 
-## 6. Communities
+## 6. Unity extensions and plugins
+
+Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools that can help you.
+
+- [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
+
+## 7. Communities
 
 - [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
