@@ -1,18 +1,35 @@
 Welcome to the Oculus Development Resources wiki! Below you will find a collection of resources aimed at learning VR development. Currently, this is focused around development for the Oculus Go in Unity, but it is possible that this will be extended later to other platforms and engines.
 
+# Table of Contents
+
+- [Unity3D Resources](#unity3d-resources)
+  * [Getting started](#getting-started)
+  * [Reference guides and documentation](#reference-guides-and-documentation)
+  * [Projects and code](#projects-and-code)
+    + [Code snippets and examples](#code-snippets-and-examples)
+    + [Example projects](#example-projects)
+    + [Game projects](#game-projects)
+  * [Videos and tutorials](#videos-and-tutorials)
+  * [Books](#books)
+  * [Unity extensions and plugins](#unity-extensions-and-plugins)
+  * [Communities](#communities)
+- [Blender resources](#blender-resources)
+  * [Videos and tutorials](#videos-and-tutorials-1)
+- [Game development resources](#game-development-resources)
+
 # Unity3D Resources
 
-## 1. Getting started
+## Getting started
 
 - [How to build an app for the Oculus Go](https://medium.com/inborn-experience/how-to-build-an-app-for-the-oculus-go-from-start-to-finish-with-unity-cb72d931ddae) - This tutorial goes into the steps required to set up your development environment, from downloading and configuring Unity, the Android SDK, to importing Oculus Utilities for Unity, to compiling your first scene in VR.
 - [How to get started with Oculus Go on Unity](https://skarredghost.com/2018/05/09/how-to-get-started-with-oculus-go-on-unity/) - "Guide through the first very basic steps in building an app for Oculus Go on Unity."
 - [Getting Started with VR Development](https://unity3d.com/learn/tutorials/topics/xr/getting-started-vr-development) - "This content has been deprecated" but this article still contains some useful information and links to more recent information that may be of some help.
 
-## 2. Reference guides and documentation
+## Reference guides and documentation
 
 - [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
-## 3. Projects and code
+## Projects and code
 
 ### Code snippets and examples
 
@@ -32,12 +49,12 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [The Ancient Island](https://github.com/kalcho97/The-Ancient-Island) - "The Ancient Island takes you to a beautiful island where you can exercise your short-term memory in very relaxing and casual way." [Oculus Go store page](https://www.oculus.com/experiences/go/1498825086844729/)
 - [GearVRSpaceShooter](https://github.com/nmehlei/GearVRSpaceShooter) - A 3D space shooter game for GearVR. Uses a few obsolete/deprecated API's, but this is easily fixed.
 
-## 4. Videos and tutorials
+## Videos and tutorials
 
 - [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although VR is not specifically covered, this seems like a high-quality and recent set of videos on Unity game development.
 - [Learn Unity 3D for Absolute Beginners](https://www.udemy.com/learnunity3d/) - Free Udemy course for Unity, with an introduction to AR.
 
-## 5. Books
+## Books
 
 The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books and videos online, including many on Unity development. You can sign up for a free trial.
 
@@ -46,13 +63,13 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [Virtual Reality Projects](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) (2015) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
 - [Learning Virtual Reality](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) (2015) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
 
-## 6. Unity extensions and plugins
+## Unity extensions and plugins
 
 Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools that can help you.
 
 - [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
 
-## 7. Communities
+## Communities
 
 - [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
@@ -63,13 +80,13 @@ Extensions and plugins for Unity can enhance your time with it. These are some e
 
 Blender is a free and very useful tool in the creation of assets for our VR game or experience. Here are some collected resources that are useful in learning to use Blender.
 
-## 1. Videos and tutorials
+## Videos and tutorials
 
 The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offers many books and videos online, including many on Unity development. You can sign up for a free trial.
 
 [Introduction to Blender LiveLessons](https://www.safaribooksonline.com/videos/introduction-to-blender/9780134191010)
 
-# Game resources
+# Game development resources
 
 This is a collection of game resources which can kickstart your project with ready-to-use, free assets.
 
