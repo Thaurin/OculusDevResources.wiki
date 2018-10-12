@@ -15,7 +15,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
   * [Communities](#communities)
 - [Blender resources](#blender-resources)
   * [Videos and tutorials](#videos-and-tutorials-1)
-- [Game development resources](#game-development-resources)
+- [Game assets](#game-assets)
 
 # Unity3D Resources
 
@@ -86,7 +86,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 [Introduction to Blender LiveLessons](https://www.safaribooksonline.com/videos/introduction-to-blender/9780134191010)
 
-# Game development resources
+# Game assets
 
 This is a collection of game resources which can kickstart your project with ready-to-use, free assets.
 
