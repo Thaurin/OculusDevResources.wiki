@@ -36,6 +36,8 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [Tracking and rendering the controller](https://forum.unity.com/threads/oculus-go-controller.555949/)
 - [Reusable scripts, objects and packages](https://github.com/SalvatoreTosti/unity-scripts)
 - [Teleport Curves](https://developer.oculus.com/blog/teleport-curves-with-the-gear-vr-controller/) - Explains how to make teleport curves, as seen in, for example, Robo Recall.
+- [VR Samples](https://assetstore.unity.com/packages/essentials/tutorial-projects/vr-samples-51519) - VR Samples from the Unity Asset Store
+- [Adding Gear VR controller support to the Unity VR Samples](https://developer.oculus.com/blog/adding-gear-vr-controller-support-to-the-unity-vr-samples/)
 
 ### Example projects
 
