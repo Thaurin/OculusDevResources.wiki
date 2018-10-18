@@ -5,10 +5,9 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [Unity3D Resources](#unity3d-resources)
   * [Getting started](#getting-started)
   * [Reference guides and documentation](#reference-guides-and-documentation)
-  * [Projects and code](#projects-and-code)
-    + [Code snippets, examples and tutorials](#code-snippets--examples-and-tutorials)
-      - [General](#general)
-      - [User interface and control](#user-interface-and-control)
+  * [Examples, tutorials and projects](#examples--tutorials-and-projects)
+    + [General](#general)
+    + [User interface and control](#user-interface-and-control)
     + [Example projects](#example-projects)
     + [Game projects](#game-projects)
   * [Videos and tutorials](#videos-and-tutorials)
@@ -31,7 +30,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 - [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
-## Examples, tutorials and complete projects
+## Examples, tutorials and projects
 
 ### General
 
