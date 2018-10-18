@@ -7,7 +7,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
   * [Reference guides and documentation](#reference-guides-and-documentation)
   * [Examples, tutorials and projects](#examples--tutorials-and-projects)
     + [General](#general)
-    + [User interface and control](#user-interface-and-control)
+    + [User interface and controls](#user-interface-and-controls)
     + [Example projects](#example-projects)
     + [Game projects](#game-projects)
   * [Videos and tutorials](#videos-and-tutorials)
@@ -38,7 +38,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [Projectile Motion Tutorial for Arrows and Missiles](https://vilbeyli.github.io/Projectile-Motion-Tutorial-for-Arrows-and-Missiles-in-Unity3D/)
 - [VR Samples](https://assetstore.unity.com/packages/essentials/tutorial-projects/vr-samples-51519) - VR Samples from the Unity Asset Store
 
-### User interface and control
+### User interface and controls
 
 - [Tracking and rendering the controller](https://forum.unity.com/threads/oculus-go-controller.555949/)
 - [Teleport Curves](https://developer.oculus.com/blog/teleport-curves-with-the-gear-vr-controller/) - Explains how to make teleport curves, as seen in, for example, Robo Recall.
