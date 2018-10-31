@@ -72,11 +72,13 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [Virtual Reality Projects](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) (2015) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
 - [Learning Virtual Reality](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) (2015) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
 
-## Unity extensions and plugins
+## Unity assets, extensions and plugins
 
-Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools that can help you.
+Assets can add great features and game assets to your projets. Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools and assets that can help you.
 
 - [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
+= [VRTK](https://www.vrtk.io/) - "VRTK is a collection of useful, reusable solutions to common problems found when building for virtual reality."
+- [Newton VR](http://www.newtonvr.com/) - "Our system allows players to pick up, drop, throw, and use held objects."
 
 ## Communities
 
