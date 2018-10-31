@@ -10,13 +10,13 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
     + [User interface and controls](#user-interface-and-controls)
     + [Example projects](#example-projects)
     + [Game projects](#game-projects)
-    + [Unity assets, extensions and plugins](#unity-assets--extensions-and-plugins)
+    + [Assets, extensions, plugins](#assets--extensions--plugins)
   * [Videos and tutorials](#videos-and-tutorials)
   * [Books](#books)
   * [Communities](#communities)
 - [Blender resources](#blender-resources)
   * [Videos and tutorials](#videos-and-tutorials-1)
-- [Game assets (music, sounds, textures, etc.)](#game-assets--music--sounds--textures--etc-)
+- [Game assets](#game-assets)
 
 # Unity3D Resources
 
@@ -59,7 +59,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [GearVRSpaceShooter](https://github.com/nmehlei/GearVRSpaceShooter) - A 3D space shooter game for GearVR. Uses a few obsolete/deprecated API's, but this is easily fixed.
 
 
-### Unity assets, extensions and plugins
+### Assets, extensions, plugins
 
 Assets can add great features and game assets to your projets. Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools and assets that can help you.
 
@@ -99,7 +99,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 [Introduction to Blender LiveLessons](https://www.safaribooksonline.com/videos/introduction-to-blender/9780134191010)
 
-# Game assets (music, sounds, textures, etc.)
+# Game assets
 
 This is a collection of game resources which can kickstart your project with ready-to-use, free assets.
 
