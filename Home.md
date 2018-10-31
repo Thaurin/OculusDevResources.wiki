@@ -1,9 +1,11 @@
 Welcome to the Oculus Development Resources wiki! Below you will find a collection of resources aimed at learning VR development. Currently, this is focused around development for the Oculus Go in Unity, but it is possible that this will be extended later to other platforms and engines.
 
+# Table of contents
+
 - [Unity3D Resources](#unity3d-resources)
   * [Getting started](#getting-started)
   * [Reference guides and documentation](#reference-guides-and-documentation)
-  * [Examples, tutorials and projects](#examples--tutorials-and-projects)
+  * [Examples, code and projects](#examples--code-and-projects)
     + [General](#general)
     + [User interface and controls](#user-interface-and-controls)
     + [Example projects](#example-projects)
@@ -28,7 +30,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 
 - [Oculus Unity Developer Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/)
 
-## Examples, tutorials and projects
+## Examples, code and projects
 
 ### General
 
@@ -62,7 +64,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 Assets can add great features and game assets to your projets. Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools and assets that can help you.
 
 - [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
-= [VRTK](https://www.vrtk.io/) - "VRTK is a collection of useful, reusable solutions to common problems found when building for virtual reality."
+- [VRTK](https://www.vrtk.io/) - "VRTK is a collection of useful, reusable solutions to common problems found when building for virtual reality."
 - [Newton VR](http://www.newtonvr.com/) - "Our system allows players to pick up, drop, throw, and use held objects."
 
 ## Videos and tutorials
@@ -84,6 +86,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [UnityForOculusGo subreddit](https://www.reddit.com/r/UnityforOculusGo/)
 - [OculusGoDev subreddit](https://www.reddit.com/r/OculusGoDev/)
 - [Gamedev subreddit](https://www.reddit.com/r/gamedev/) - A general gamedev subreddit that offers tons of useful information, a good [Getting Started guide](https://www.reddit.com/r/gamedev/wiki/faq#wiki_getting_started), [FAQ](https://www.reddit.com/r/gamedev/wiki/faq) and [Wiki](https://www.reddit.com/r/gamedev/wiki/index).
+- [Unity Tutorials subreddit](https://www.reddit.com/r/unity_tutorials/) - Subreddit for Unity tutorials
 - [Unity VR forum](https://forum.unity.com/forums/vr.160/)
 
 # Blender resources
