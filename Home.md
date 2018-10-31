@@ -1,7 +1,5 @@
 Welcome to the Oculus Development Resources wiki! Below you will find a collection of resources aimed at learning VR development. Currently, this is focused around development for the Oculus Go in Unity, but it is possible that this will be extended later to other platforms and engines.
 
-# Table of Contents
-
 - [Unity3D Resources](#unity3d-resources)
   * [Getting started](#getting-started)
   * [Reference guides and documentation](#reference-guides-and-documentation)
@@ -10,13 +8,13 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
     + [User interface and controls](#user-interface-and-controls)
     + [Example projects](#example-projects)
     + [Game projects](#game-projects)
+    + [Unity assets, extensions and plugins](#unity-assets--extensions-and-plugins)
   * [Videos and tutorials](#videos-and-tutorials)
   * [Books](#books)
-  * [Unity extensions and plugins](#unity-extensions-and-plugins)
   * [Communities](#communities)
 - [Blender resources](#blender-resources)
   * [Videos and tutorials](#videos-and-tutorials-1)
-- [Game assets](#game-assets)
+- [Game assets (music, sounds, textures, etc.)](#game-assets--music--sounds--textures--etc-)
 
 # Unity3D Resources
 
@@ -58,6 +56,15 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [The Ancient Island](https://github.com/kalcho97/The-Ancient-Island) - "The Ancient Island takes you to a beautiful island where you can exercise your short-term memory in very relaxing and casual way." [Oculus Go store page](https://www.oculus.com/experiences/go/1498825086844729/)
 - [GearVRSpaceShooter](https://github.com/nmehlei/GearVRSpaceShooter) - A 3D space shooter game for GearVR. Uses a few obsolete/deprecated API's, but this is easily fixed.
 
+
+### Unity assets, extensions and plugins
+
+Assets can add great features and game assets to your projets. Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools and assets that can help you.
+
+- [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
+= [VRTK](https://www.vrtk.io/) - "VRTK is a collection of useful, reusable solutions to common problems found when building for virtual reality."
+- [Newton VR](http://www.newtonvr.com/) - "Our system allows players to pick up, drop, throw, and use held objects."
+
 ## Videos and tutorials
 
 - [Hands-on Game Development with Unity 2018.1](https://www.safaribooksonline.com/api/v1/dashboard/continue/9781788398701/) - Although VR is not specifically covered, this seems like a high-quality and recent set of videos on Unity game development.
@@ -71,14 +78,6 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 - [Unity in Action: Multiplatform game development in C# with Unity 5](https://www.safaribooksonline.com/library/view/unity-in-action/9781617292323/) - Although it is about Unity 5 (March 2017), I've seen this book recommended on the internet.
 - [Virtual Reality Projects](https://www.safaribooksonline.com/library/view/unity-virtual-reality/9781783988556/) (2015) - "Explore the world of Virtual Reality by building immersive and fun VR projects using Unity 3D"
 - [Learning Virtual Reality](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/) (2015) - "This hands-on guide takes you through VR development essentials for desktop, mobile, and browser-based applications." [Chapter 4](https://www.safaribooksonline.com/library/view/learning-virtual-reality/9781491922828/ch04.html#idp5170624) talks about going mobile with GearVR.
-
-## Unity assets, extensions and plugins
-
-Assets can add great features and game assets to your projets. Extensions and plugins for Unity can enhance your time with it. These are some examples of useful tools and assets that can help you.
-
-- [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
-= [VRTK](https://www.vrtk.io/) - "VRTK is a collection of useful, reusable solutions to common problems found when building for virtual reality."
-- [Newton VR](http://www.newtonvr.com/) - "Our system allows players to pick up, drop, throw, and use held objects."
 
 ## Communities
 
@@ -97,7 +96,7 @@ The website [www.safaribookslonline.com](http://www.safaribookslonline.com) offe
 
 [Introduction to Blender LiveLessons](https://www.safaribooksonline.com/videos/introduction-to-blender/9780134191010)
 
-# Game assets
+# Game assets (music, sounds, textures, etc.)
 
 This is a collection of game resources which can kickstart your project with ready-to-use, free assets.
 
