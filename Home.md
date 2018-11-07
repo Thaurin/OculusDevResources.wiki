@@ -66,6 +66,7 @@ Assets can add great features and game assets to your projets. Extensions and pl
 - [Compile Time Tracker](https://github.com/DarrenTsung/DTCompileTimeTracker) - Compilation can take up a lot of time. Tracking it with this Editor tracker can help you shorten that time.
 - [VRTK](https://www.vrtk.io/) - "VRTK is a collection of useful, reusable solutions to common problems found when building for virtual reality."
 - [Newton VR](http://www.newtonvr.com/) - "Our system allows players to pick up, drop, throw, and use held objects."
+- [How to Git with Unity](https://robots.thoughtbot.com/how-to-git-with-unity) - Good advice on using git source control effectively (which you really should use).
 
 ## Videos and tutorials
 
