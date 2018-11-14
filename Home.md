@@ -25,6 +25,7 @@ Welcome to the Oculus Development Resources wiki! Below you will find a collecti
 - [How to build an app for the Oculus Go](https://medium.com/inborn-experience/how-to-build-an-app-for-the-oculus-go-from-start-to-finish-with-unity-cb72d931ddae) - This tutorial goes into the steps required to set up your development environment, from downloading and configuring Unity, the Android SDK, to importing Oculus Utilities for Unity, to compiling your first scene in VR.
 - [How to get started with Oculus Go on Unity](https://skarredghost.com/2018/05/09/how-to-get-started-with-oculus-go-on-unity/) - "Guide through the first very basic steps in building an app for Oculus Go on Unity."
 - [Getting Started with VR Development](https://unity3d.com/learn/tutorials/topics/xr/getting-started-vr-development) - "This content has been deprecated" but this article still contains some useful information and links to more recent information that may be of some help.
+- [Everything you need to know to develop for Oculus Go](https://developer.oculus.com/blog/everything-you-need-to-know-to-develop-for-oculus-go/) - Article by Oculus introducing some specifics for Oculus Go development
 
 ## Reference guides and documentation
 
